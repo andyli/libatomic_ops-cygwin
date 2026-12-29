@@ -1,5 +1,5 @@
 NAME="libatomic_ops"
-VERSION=7.10.0
+VERSION=7.10.2
 RELEASE=1
 CATEGORY="Libs"
 SUMMARY="Atomic memory update operation library"
